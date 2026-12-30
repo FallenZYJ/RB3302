@@ -48,7 +48,7 @@ On your own computer:
 rviz2
 ```
 
-![RViz](images/laser_rviz2.png)
+![RViz](../robot_ws/laser_rviz2.png)
 
 ## Build
 
